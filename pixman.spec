@@ -32,10 +32,10 @@
 Summary:	A pixel manipulation library
 Name:		pixman
 Version:	0.46.4
-Release:	1
+Release:	2
 License:	MIT
 Group:		System/Libraries
-Url:		https://gitweb.freedesktop.org/?p=pixman.git
+Url:		https://pixman.org/
 Source0:	http://xorg.freedesktop.org/releases/individual/lib/%{name}-%{version}.tar.xz
 BuildRequires:	meson
 BuildRequires:	pkgconfig(zlib)
